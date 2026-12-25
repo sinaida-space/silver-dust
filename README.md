@@ -16,4 +16,4 @@ The library and the font are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-By Sinaida Krivchenko, [sinaida.eu](https://sinaida.eu).
+By Sinaida Krivchenko, [sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/).
