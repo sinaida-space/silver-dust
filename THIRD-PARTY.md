@@ -8,7 +8,7 @@ SILVER DUST uses the work below. Each item stays under its own licence, which go
 | --- | --- | --- | --- |
 | PptxGenJS | 3.12.0 | MIT | https://github.com/gitbrent/PptxGenJS |
 
-PptxGenJS is served from this repository as `vendor/pptxgen.bundle.js` and writes the .pptx file. Its bundle includes JSZip, which is available under the MIT licence or the GPL 3.0 or later.
+PptxGenJS is served from this repository as `vendor/pptxgen.bundle.js` and writes the .pptx file. Its bundle includes JSZip, which is available under the MIT licence or the GPL 3.0 or later; this project uses it under MIT. Licence texts: `vendor/LICENSE-pptxgenjs.txt` and `vendor/LICENSE-jszip.txt`.
 
 ## Font
 
